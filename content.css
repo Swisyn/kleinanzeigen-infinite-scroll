@@ -1,0 +1,36 @@
+#kais-sentinel {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px 0;
+  font-size: 14px;
+  color: #767676;
+  text-align: center;
+}
+
+#kais-sentinel.kais-error {
+  color: #c0392b;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+/* Unfilled ad slots (Liberty ad network) left as empty boxes taking up space. */
+[data-liberty-position-name]:empty,
+.liberty-hide-unfilled:empty {
+  display: none !important;
+}
+
+#kais-page-badge {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  z-index: 2147483647;
+  background: #000;
+  color: #fff;
+  font-size: 12px;
+  font-family: Arial, sans-serif;
+  padding: 4px 10px;
+  border-radius: 12px;
+  opacity: 0.8;
+  pointer-events: none;
+}

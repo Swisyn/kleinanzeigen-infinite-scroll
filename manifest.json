@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Kleinanzeigen Infinite Scroll",
+  "version": "1.0.0",
+  "description": "Auto-loads the next page of search results on kleinanzeigen.de instead of requiring a click on \"Nächste\".",
+  "content_scripts": [
+    {
+      "matches": ["https://www.kleinanzeigen.de/s-*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
